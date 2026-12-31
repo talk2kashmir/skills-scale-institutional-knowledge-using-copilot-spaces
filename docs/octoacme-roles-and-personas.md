@@ -120,6 +120,7 @@ The Engineering / Technical Lead sets technical direction and ensures that archi
 - Aligns with Product Managers on feasibility, scope, and delivery trade-offs
 - Shares dependencies and estimates with Project Managers
 - Coordinates with QA / Test and Release / DevOps Leads on validation and deployment readiness
+- Presents technical options and risks to stakeholders in coordination with Project Managers and Product Managers
 
 ---
 
@@ -145,6 +146,7 @@ The QA / Test Lead defines the testing strategy and quality gates that demonstra
 - Coordinates usability validation with the UX / Design Lead
 - Reports quality status and release blockers to Project Managers
 - Collaborates with Security and Release / DevOps Leads on security checks and smoke testing
+- Communicates acceptance and quality outcomes to stakeholders alongside Project Managers and Product Managers
 
 ---
 
@@ -167,8 +169,9 @@ The Release / DevOps Lead owns deployment planning, automation, release health, 
 ### Typical Interactions
 - Works with Developers on build and deployment readiness
 - Coordinates smoke tests and environment validation with QA / Test Leads
-- Aligns release windows and stakeholder communications with Project Managers
+- Aligns release windows and stakeholder communications with Project Managers and Product Managers
 - Partners with Security Leads on controls, scanning, and incident escalation
+- Provides release status and operational risks to stakeholders with Project Managers
 
 ---
 
